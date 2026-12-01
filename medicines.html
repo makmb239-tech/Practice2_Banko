@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>Ліки</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header>
+    <h1>Довідник аптеки</h1>
+    <nav>
+      <a href="index.html">Головна</a>
+      <a href="medicines.html">Ліки</a>
+    </nav>
+  </header>
+
+  <main>
+    <table>
+      <tr>
+        <th>Назва</th>
+        <th>Виробник</th>
+        <th>Діюча речовина</th>
+        <th>Форма випуску</th>
+        <th>Ціна</th>
+      </tr>
+      <tr>
+        <td>Нурофен</td>
+        <td>Reckitt</td>
+        <td>Ібупрофен</td>
+        <td>Таблетки</td>
+        <td>145</td>
+      </tr>
+      <tr>
+        <td>Парацетамол</td>
+        <td>Дарниця</td>
+        <td>Парацетамол</td>
+        <td>Таблетки</td>
+        <td>42</td>
+      </tr>
+      <tr>
+        <td>Амоксиклав</td>
+        <td>Sandoz</td>
+        <td>Амоксицилін</td>
+        <td>Таблетки</td>
+        <td>310</td>
+      </tr>
+      <tr>
+        <td>Но-шпа</td>
+        <td>Sanofi</td>
+        <td>Дротаверин</td>
+        <td>Таблетки</td>
+        <td>168</td>
+      </tr>
+      <tr>
+        <td>Цитрамон</td>
+        <td>Фармак</td>
+        <td>Ацетилсаліцилова кислота</td>
+        <td>Таблетки</td>
+        <td>37</td>
+      </tr>
+    </table>
+
+    <form action="https://httpbin.org/post" method="post">
+      <label for="name">Назва</label>
+      <input id="name" name="name" type="text" required maxlength="50">
+
+      <label for="manufacturer">Виробник</label>
+      <select id="manufacturer" name="manufacturer" required>
+        <option value="Дарниця">Дарниця</option>
+        <option value="Фармак">Фармак</option>
+        <option value="Reckitt">Reckitt</option>
+      </select>
+
+      <label for="substance">Діюча речовина</label>
+      <input id="substance" name="substance" type="text" required maxlength="50">
+
+      <label for="form">Форма випуску</label>
+      <input id="form" name="form" type="text" required maxlength="50">
+
+      <label for="price">Ціна</label>
+      <input id="price" name="price" type="number" required min="1" max="10000">
+
+      <button type="submit">Додати</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>2026</p>
+  </footer>
+</body>
+</html>
